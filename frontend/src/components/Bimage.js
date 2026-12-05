@@ -3,7 +3,7 @@ import React from 'react';
 function BackgroundImage() {
   return (
     <div style={{
-      background: `url(https://www.balihappy.com/images/jimbaran-villas/villa-uma-nina/villa-uma-nina.jpg)`,
+      background: `url(/images/lakeview-living.jpg)`,
       backgroundSize: 'cover',
       backgroundPosition: 'center',
       display: 'flex',
