@@ -31,6 +31,8 @@ Open http://localhost:4000.
 
 Sign in as the seller, then use Sell to add or remove a listing. Sign in as the buyer, then use Buy to search by city, type, and budget.
 
+The built site is committed in `frontend/build`, so hosting only has to install the server. After changing anything in `frontend/src`, run `npm run frontend:build` and commit the new `frontend/build` folder.
+
 Mail is accepted by the site even when no mailbox is configured. Set `MAIL_USER` and `MAIL_PASS` in `.env` when a real mailbox should send the login and signup notes.
 
 ## What changed from the original listing site

@@ -1,10 +1,15 @@
 # Review 1 site: https://github.com/SudhakarYadav6064/Dream-House-version1
 # The final version is the separate Dream-House repository.
+# frontend/build is committed, so Render only installs the server. Building the
+# React site on the free plan needs more than its 512 MB of memory.
 services:
   - type: web
     name: dream-house-review-1
     runtime: node
     plan: free
-    buildCommand: npm install && npm run frontend:install && CI=false GENERATE_SOURCEMAP=false npm run frontend:build
+    buildCommand: npm install
     startCommand: node scripts/local.js
     healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
