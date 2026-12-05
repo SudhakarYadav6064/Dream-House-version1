@@ -1,0 +1,9 @@
+# Review 1 site. The final version is the separate Dream-House repository.
+services:
+  - type: web
+    name: dream-house-review-1
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run frontend:install && CI=false GENERATE_SOURCEMAP=false npm run frontend:build
+    startCommand: node scripts/local.js
+    healthCheckPath: /api/health

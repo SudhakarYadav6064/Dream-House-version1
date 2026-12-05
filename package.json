@@ -1,0 +1,26 @@
+{
+  "name": "dream-house-review-1",
+  "version": "1.0.0",
+  "description": "Dream House review 1: listings, accounts, and search before scam protection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "local": "node scripts/local.js",
+    "frontend:install": "npm install --prefix frontend",
+    "frontend:build": "npm run build --prefix frontend"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.18.2",
+    "mongodb-memory-server": "^9.5.0",
+    "mongoose": "^6.9.1",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.7",
+    "nodemon": "^3.0.1"
+  }
+}
