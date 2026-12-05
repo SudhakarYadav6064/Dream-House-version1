@@ -13,6 +13,7 @@ export function BuyerLogin(props){
     const [mailData, setInfo] = useState({});
 
     useEffect(() => {
+        if (!mailData.email) return;
         Axios.post("/Mail/loginmail", mailData)
           .then((res) => {
             if (res.status === 200) {
